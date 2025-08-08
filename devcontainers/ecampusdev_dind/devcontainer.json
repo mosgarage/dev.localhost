@@ -1,0 +1,85 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/docker-in-docker
+{
+	"name": "eCampuslearning_dnd",
+	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+	"image": "mcr.microsoft.com/devcontainers/base:bullseye",
+
+	"features": {
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {
+			"version": "latest",
+			"enableNonRootDocker": "true",
+			"moby": "true"
+		},
+		"ghcr.io/devcontainers/features/go:1": {},
+		"ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/php:1": {},
+		"ghcr.io/devcontainers/features/python:1": {},
+		"ghcr.io/devcontainers/features/sshd:1": {},
+		"ghcr.io/stuartleeks/dev-container-features/add-host:1": {},
+		"ghcr.io/natescherer/devcontainers-custom-features/powershell-resources:1": {},
+		"ghcr.io/christophermacgown/devcontainer-features/easy-container-hooks:1": {},
+		"ghcr.io/codeman99/features/circleci-cli:1": {},
+		"ghcr.io/itsmechlark/features/doppler:2": {},
+		"ghcr.io/audacioustux/devcontainers/common-utils-extras:1": {},
+		"ghcr.io/jpawlowski/devcontainer-features/powershell-extended:2": {},
+		"ghcr.io/devcontainers-extra/features/ansible:2": {},
+		"ghcr.io/devcontainers-extra/features/circleci-cli:1": {},
+		"ghcr.io/devcontainers-extra/features/cloudflared-fips:1": {},
+		"ghcr.io/devcontainers-extra/features/cmake:1": {},
+		"ghcr.io/devcontainers-extra/features/devcontainers-cli:1": {},
+		"ghcr.io/devcontainers-extra/features/gh-release:1": {},
+		"ghcr.io/devcontainers-extra/features/mongodb-atlas-cli-homebrew:1": {},
+		"ghcr.io/devcontainers-extra/features/node-asdf:0": {},
+		"ghcr.io/devcontainers-extra/features/pipenv:2": {},
+		"ghcr.io/devcontainers-extra/features/podman-homebrew:1": {},
+		"ghcr.io/devcontainers-extra/features/powershell:1": {},
+		"ghcr.io/devcontainers-extra/features/vscode-cli:1": {},
+		"ghcr.io/devcontainers-extra/features/vscode-server:1": {},
+		"ghcr.io/coder/devcontainer-features/code-server:1": {}
+	}
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	 "forwardPorts": [
+		3000, // Example port for a web server
+		8000, // Example port for a web application
+		5000, // Example port for a backend service
+		8080, // Example port for a web application
+		5432, // Example port for a PostgreSQL database
+		6379, // Example port for a Redis database
+		27017, // Example port for a MongoDB database
+		9200, // Example port for an Elasticsearch service
+		9300, // Example port for an Elasticsearch service
+		5001, // Example port for a backend service
+		5002, // Example port for a backend service
+		5003, // Example port for a backend service
+		5004, // Example port for a backend service
+	 ],
+
+	// Use 'postCreateCommand' to run commands after the container is created.'",
+	 "postCreateCommand": "/usr/local/bin/setup-container",
+     "remoteUser": "ecampusdev",
+     "remoteEnv": {
+
+	// Configure tool-specific properties.
+	// "customizations": {},
+
+	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
+	 "remoteUser": "ecampusdev"
+}
+				"ms-azuretools.vscode-docker",
+				"GitHub.copilot",
+				"GitHub.copilot-chat",
+				"ms-vscode.remote-explorer",
+				"hoyt-tian.gitbook-kit",
+				"vscode-extensions-farshid.vscode-extensions-farshid",
+				"johnstoncode.svn-scm",
+				"EditorConfig.EditorConfig",
+				"bobmagicii.dashyeah",
+				"AlbertoRota.dasshboard",
+				"DanielVarentsoff.vscode-dashboard-window-colors",
+				"bierner.markdown-preview-github-styles"
+			]
+		}
+	}
+}

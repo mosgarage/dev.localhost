@@ -1,0 +1,21 @@
+services:
+  jupyter:
+    image: quay.io/jupyter/scipy-notebook
+    ports:
+    - "8888:8888"
+    volumes:
+    - ./notebooks:/home/officialmofabs/.notebooks/
+    environment:
+      JUPYTER_ENABLE_LAB: "yes"
+      JUPYTER_TOKEN: "officialmofabs"
+    restart: unless-stopped
+    networks:
+    - iotstack
+networks:
+  iotstack:
+    external: true
+    name: iotstack
+version: '3.8'
+command: "start-notebook.sh --NotebookApp.token='officialmofabs' --NotebookApp.password='officialmofabs' --NotebookApp.allow_origin='*'"
+
+# This file is part of IOTstack

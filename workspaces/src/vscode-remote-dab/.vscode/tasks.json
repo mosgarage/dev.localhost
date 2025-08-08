@@ -1,0 +1,59 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Execute SQL Query",
+            "type": "shell",
+            "command": "code",
+            "args": [
+                "--goto",
+                "${workspaceFolder}/scripts/verifyDatabase.sql"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Build SQL Database project",
+            "type": "shell",
+            "command": "dotnet build",
+            "options": {
+                "cwd": "${workspaceFolder}/database/Library"
+            }
+        },
+        {
+            "label": "Deploy SQL Database project",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                ".devcontainer/sql/postCreateCommand.sh",
+                "database/Library/bin/Debug"
+            ]
+        },
+        {
+            "label": "Trust .NET HTTPS certificate for Data API builder",
+            "type": "shell",
+            "command": "dotnet dev-certs https --trust",
+            "options": {
+                "cwd": "${workspaceFolder}/dab"
+            }
+        },
+        {
+            "label": "Run Data API builder",
+            "type": "shell",
+            "command": "dab start --config=dab.config.json --no-https-redirect",
+            "options": {
+                "cwd": "${workspaceFolder}/dab"
+            }
+        },
+        {
+            "label": "Open Swagger UI",
+            "type": "shell",
+            "command": "xdg-open http://localhost:5000/swagger/index.html",
+            "problemMatcher": []
+        }
+    ]
+}

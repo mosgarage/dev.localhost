@@ -1,0 +1,25 @@
+{
+  "name": "Remote officialmofabs VPS",
+  "image": "mcr.microsoft.com/vscode/devcontainers/officialmofabs:latest",
+  "remoteUser": "officialmofabs",
+  "forwardPorts": [],
+  "postCreateCommand": "echo 'Setup complete!'",
+  "runArgs": [
+    "--network=host"
+  ],
+  "mounts": [
+    "source=<your-ssh-key>,target=/home/officialmofabs/.ssh/id_rsa,type=bind,consistency=consistent"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "ssh": {
+    "host": "<your-vps-ip>",
+    "username": "officialmofabs",
+    "privateKey": "/home/officialmofabs/.ssh/id_rsa"
+  }
+}

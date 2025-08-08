@@ -1,0 +1,1312 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "dotnet-format/10.0.100-preview.6.25358.103": {
+        "dependencies": {
+          "Microsoft.Build": "17.15.0-preview-25358-103",
+          "Microsoft.CodeAnalysis": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.CSharp": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.CSharp.Features": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Features": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.VisualBasic": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.VisualBasic.Features": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Workspaces.MSBuild": "5.0.0-1.25358.103",
+          "Microsoft.Extensions.FileSystemGlobbing": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Logging": "10.0.0-preview.6.25358.103",
+          "System.CommandLine": "2.0.0-beta6.25358.103"
+        },
+        "runtime": {
+          "dotnet-format.dll": {}
+        },
+        "resources": {
+          "cs/dotnet-format.resources.dll": {
+            "locale": "cs"
+          },
+          "de/dotnet-format.resources.dll": {
+            "locale": "de"
+          },
+          "es/dotnet-format.resources.dll": {
+            "locale": "es"
+          },
+          "fr/dotnet-format.resources.dll": {
+            "locale": "fr"
+          },
+          "it/dotnet-format.resources.dll": {
+            "locale": "it"
+          },
+          "ja/dotnet-format.resources.dll": {
+            "locale": "ja"
+          },
+          "ko/dotnet-format.resources.dll": {
+            "locale": "ko"
+          },
+          "pl/dotnet-format.resources.dll": {
+            "locale": "pl"
+          },
+          "pt-BR/dotnet-format.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "ru/dotnet-format.resources.dll": {
+            "locale": "ru"
+          },
+          "tr/dotnet-format.resources.dll": {
+            "locale": "tr"
+          },
+          "zh-Hans/dotnet-format.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "zh-Hant/dotnet-format.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Humanizer.Core/2.14.1": {
+        "runtime": {
+          "lib/net6.0/Humanizer.dll": {
+            "assemblyVersion": "2.14.0.0",
+            "fileVersion": "2.14.1.48190"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Build/17.15.0-preview-25358-103": {
+        "dependencies": {
+          "Microsoft.Build.Framework": "17.15.0-preview-25358-103",
+          "Microsoft.NET.StringTools": "17.15.0-preview-25358-103",
+          "System.Configuration.ConfigurationManager": "10.0.0-preview.6.25358.103",
+          "System.Diagnostics.EventLog": "10.0.0-preview.6.25358.103",
+          "System.Reflection.MetadataLoadContext": "10.0.0-preview.6.25358.103",
+          "System.Security.Cryptography.ProtectedData": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.Build.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "17.15.0.35903"
+          }
+        }
+      },
+      "Microsoft.Build.Framework/17.15.0-preview-25358-103": {
+        "runtime": {
+          "lib/net9.0/Microsoft.Build.Framework.dll": {
+            "assemblyVersion": "15.1.0.0",
+            "fileVersion": "17.15.0.35903"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.0-preview.6.25358.103",
+          "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.VisualBasic.Workspaces": "5.0.0-1.25358.103",
+          "System.Composition": "9.0.0"
+        }
+      },
+      "Microsoft.CodeAnalysis.AnalyzerUtilities/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.CodeAnalysis.AnalyzerUtilities.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Common/5.0.0-1.25358.103": {
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp.Features/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.CSharp": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Elfie": "1.0.0",
+          "Microsoft.CodeAnalysis.Features": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "5.0.0-1.25358.103",
+          "Microsoft.DiaSymReader": "2.2.0-beta.25358.103",
+          "System.Composition": "9.0.0",
+          "System.Configuration.ConfigurationManager": "10.0.0-preview.6.25358.103",
+          "System.Diagnostics.EventLog": "10.0.0-preview.6.25358.103",
+          "System.Security.Cryptography.ProtectedData": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Features.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Features.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp.Workspaces/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.CSharp": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "5.0.0-1.25358.103",
+          "System.Composition": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Elfie/1.0.0": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.CodeAnalysis.Elfie.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.16"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Features/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.AnalyzerUtilities": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Elfie": "1.0.0",
+          "Microsoft.CodeAnalysis.Scripting.Common": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "5.0.0-1.25358.103",
+          "Microsoft.DiaSymReader": "2.2.0-beta.25358.103",
+          "System.Composition": "9.0.0",
+          "System.Configuration.ConfigurationManager": "10.0.0-preview.6.25358.103",
+          "System.Diagnostics.EventLog": "10.0.0-preview.6.25358.103",
+          "System.Security.Cryptography.ProtectedData": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.Features.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Features.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Scripting.Common/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.Scripting.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.VisualBasic/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.VisualBasic.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.VisualBasic.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.VisualBasic.Features/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.Elfie": "1.0.0",
+          "Microsoft.CodeAnalysis.Features": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.VisualBasic.Workspaces": "5.0.0-1.25358.103",
+          "Microsoft.DiaSymReader": "2.2.0-beta.25358.103",
+          "System.Composition": "9.0.0",
+          "System.Configuration.ConfigurationManager": "10.0.0-preview.6.25358.103",
+          "System.Diagnostics.EventLog": "10.0.0-preview.6.25358.103",
+          "System.Security.Cryptography.ProtectedData": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.VisualBasic.Features.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.VisualBasic.Features.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.VisualBasic.Workspaces/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.VisualBasic": "5.0.0-1.25358.103",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "5.0.0-1.25358.103",
+          "System.Composition": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.VisualBasic.Workspaces.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.VisualBasic.Workspaces.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Workspaces.Common/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.CodeAnalysis.Common": "5.0.0-1.25358.103",
+          "System.Composition": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Workspaces.MSBuild/5.0.0-1.25358.103": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.Build.Framework": "17.15.0-preview-25358-103",
+          "Microsoft.CodeAnalysis.Workspaces.Common": "5.0.0-1.25358.103",
+          "Microsoft.Extensions.DependencyInjection": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Logging": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Options": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Primitives": "10.0.0-preview.6.25358.103",
+          "Microsoft.VisualStudio.SolutionPersistence": "1.0.52",
+          "Newtonsoft.Json": "13.0.3",
+          "System.Composition": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          },
+          "lib/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.DiaSymReader/2.2.0-beta.25358.103": {
+        "runtime": {
+          "lib/net10.0/Microsoft.DiaSymReader.dll": {
+            "assemblyVersion": "2.2.0.0",
+            "fileVersion": "2.200.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Options": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0-preview.6.25358.103",
+          "Microsoft.Extensions.Primitives": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "Microsoft.NET.StringTools/17.15.0-preview-25358-103": {
+        "runtime": {
+          "lib/net9.0/Microsoft.NET.StringTools.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "17.15.0.35903"
+          }
+        }
+      },
+      "Microsoft.VisualStudio.SolutionPersistence/1.0.52": {
+        "runtime": {
+          "lib/net8.0/Microsoft.VisualStudio.SolutionPersistence.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.52.6595"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.3.27908"
+          }
+        }
+      },
+      "System.CommandLine/2.0.0-beta6.25358.103": {
+        "runtime": {
+          "lib/net8.0/System.CommandLine.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.25.35903"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/System.CommandLine.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/System.CommandLine.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/System.CommandLine.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/System.CommandLine.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/System.CommandLine.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/System.CommandLine.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/System.CommandLine.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/System.CommandLine.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/System.CommandLine.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/System.CommandLine.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/System.CommandLine.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/System.CommandLine.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/System.CommandLine.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "System.Composition/9.0.0": {
+        "dependencies": {
+          "System.Composition.AttributedModel": "10.0.0-preview.6.25358.103",
+          "System.Composition.Convention": "10.0.0-preview.6.25358.103",
+          "System.Composition.Hosting": "10.0.0-preview.6.25358.103",
+          "System.Composition.Runtime": "10.0.0-preview.6.25358.103",
+          "System.Composition.TypedParts": "10.0.0-preview.6.25358.103"
+        }
+      },
+      "System.Composition.AttributedModel/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/System.Composition.AttributedModel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Composition.Convention/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "System.Composition.AttributedModel": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/System.Composition.Convention.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Composition.Hosting/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "System.Composition.Runtime": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/System.Composition.Hosting.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Composition.Runtime/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/System.Composition.Runtime.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Composition.TypedParts/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "System.Composition.AttributedModel": "10.0.0-preview.6.25358.103",
+          "System.Composition.Hosting": "10.0.0-preview.6.25358.103",
+          "System.Composition.Runtime": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/System.Composition.TypedParts.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/10.0.0-preview.6.25358.103": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "10.0.0-preview.6.25358.103",
+          "System.Security.Cryptography.ProtectedData": "10.0.0-preview.6.25358.103"
+        },
+        "runtime": {
+          "lib/net10.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          },
+          "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Reflection.MetadataLoadContext/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/System.Reflection.MetadataLoadContext.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/10.0.0-preview.6.25358.103": {
+        "runtime": {
+          "lib/net10.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.35903"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "dotnet-format/10.0.100-preview.6.25358.103": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Humanizer.Core/2.14.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
+      "path": "humanizer.core/2.14.1",
+      "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sRwUhYmR5itTMUzpzD9g6xor1X6U6pswhe2oQdPxElysl7sOjdfK2MZw1lY1ceIyZBFJZdmHPHpmZfqJ7umBeQ==",
+      "path": "microsoft.bcl.asyncinterfaces/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.bcl.asyncinterfaces.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Build/17.15.0-preview-25358-103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+9CbGPc+PgWameYUf2h6p2YhcJ0GiXgC2MYRW9ps/lgEH5sAAy5kHC6jMur5y0E+yE0c4dYYKRHY+cMjc7Jclw==",
+      "path": "microsoft.build/17.15.0-preview-25358-103",
+      "hashPath": "microsoft.build.17.15.0-preview-25358-103.nupkg.sha512"
+    },
+    "Microsoft.Build.Framework/17.15.0-preview-25358-103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-W8rM1AmDZJ/OBnho+f3VxPYE/f6WbM4FJYUSn/imvgBjzANQZ4baTTz6g5NY4i8KRNi/mw7vyip1Pvl71zInQg==",
+      "path": "microsoft.build.framework/17.15.0-preview-25358-103",
+      "hashPath": "microsoft.build.framework.17.15.0-preview-25358-103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MycE5Ubh34CaSOtfYKl0KTcK1PnaaHL9pej3EttrfHElV0+UybIAv48pWJNa3Wu0uZ7qvnaeuD6ZMFmG5kC1HA==",
+      "path": "microsoft.codeanalysis/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.AnalyzerUtilities/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K5DkQRMswIqC/GrvRczV45rqgYM1HSSlKidpYUobpGU99G4u5kEDu6JYa+PzHHJc8Nmlzi+tB4v7yuvmnw0Efg==",
+      "path": "microsoft.codeanalysis.analyzerutilities/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.analyzerutilities.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-D584j7X66PQ73PHZxDIwobD8iaMvX6841qBl71Iz37HtsLgFP1oqTBo3RKwVsj5ud0eqiB5Phu7t0ui62ZjhJw==",
+      "path": "microsoft.codeanalysis.common/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.common.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hDQ2LvAAGZ0eKXei3Gd30vNZ/Ome6SUWuI/2pSS8LlsDkwRnO2V3x/GT45dJzU+utG3mXIV84/8Yb8ZkLEhoNg==",
+      "path": "microsoft.codeanalysis.csharp/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.csharp.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp.Features/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wSH+JHc+eb86raxBqyUxfn+VZsnaDKPrL4xeJQ0ZbSBqgqRpuG3xG6B650hLW59jrYdyWr+pkI2K9hWkaRq8Ug==",
+      "path": "microsoft.codeanalysis.csharp.features/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.csharp.features.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp.Workspaces/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5V4Sxh8ulyWknUAFDowbOjQhwlyFjqfS5cogiY71wimEPllsvMCD7QUZNqH/wm9v3l2jmUmHKRgLkOG5avSQ3w==",
+      "path": "microsoft.codeanalysis.csharp.workspaces/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.csharp.workspaces.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Elfie/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r12elUp4MRjdnRfxEP+xqVSUUfG3yIJTBEJGwbfvF5oU4m0jb9HC0gFG28V/dAkYGMkRmHVi3qvrnBLQSw9X3Q==",
+      "path": "microsoft.codeanalysis.elfie/1.0.0",
+      "hashPath": "microsoft.codeanalysis.elfie.1.0.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Features/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+vA0NpoiZNbmJJOkrOy5NPOaXUuxmt38OoJ1Qi8i/DOAFBTUVHvkEfuKFSeZPiyoEQFlYR6XIlB+jFzQlmYvUQ==",
+      "path": "microsoft.codeanalysis.features/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.features.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Scripting.Common/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SIOLsXLnkL573BSgueWQuJlZKuwHUj9YDNqcsa626h1B7nMa5A6qhY6tb48Whws0DxX1c2+DTEOaYhQJsxDLfQ==",
+      "path": "microsoft.codeanalysis.scripting.common/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.scripting.common.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.VisualBasic/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NE/FSsc8S7jR9icUnKTAMXe2l0XO5JgL4ltkM8uNziU6xHk4QBvMIQ0c2j4jz0Vi24OZo/75S3LRQVcRy5q5FQ==",
+      "path": "microsoft.codeanalysis.visualbasic/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.visualbasic.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.VisualBasic.Features/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rrLtqNiqm0hE3Z1lwyLJnnOECs8Sv1G9lbmDqFhy3G5XPkvXewSVQIKA7b4mLeROYX6Ki9uWTaBUrTEP9qe7Qg==",
+      "path": "microsoft.codeanalysis.visualbasic.features/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.visualbasic.features.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.VisualBasic.Workspaces/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-76K5CqMISeCkKlFniB+Fds4bG+BcC7836Q+Wo8YbXFzTwvG03kbPgIgR0ZRHOXL5L0+nfOtkmbQB66rr7q8FXQ==",
+      "path": "microsoft.codeanalysis.visualbasic.workspaces/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.visualbasic.workspaces.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Workspaces.Common/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5nAhWd3htyn3xtVd/9NFr8xvuUH63g67JwN1zl4R+5lFTH5SpNUepmLrOnI3Ll1S8WX6UaJ9u/FZHzl/a3ewQg==",
+      "path": "microsoft.codeanalysis.workspaces.common/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.workspaces.common.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Workspaces.MSBuild/5.0.0-1.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SUAyQrvGjBlVBogdMigLwbo9rNcwxYCmAbDOfGej66lzD3wkI4f8HCL701eTbVCag6sgeK9TraFKbQsFhVcLFA==",
+      "path": "microsoft.codeanalysis.workspaces.msbuild/5.0.0-1.25358.103",
+      "hashPath": "microsoft.codeanalysis.workspaces.msbuild.5.0.0-1.25358.103.nupkg.sha512"
+    },
+    "Microsoft.DiaSymReader/2.2.0-beta.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dFCB3BMXBuwpTWHbBOlRR1OOd7i3JpggTfY4tZSyNuKWeOy6OWUcEZoFZwfTP2Zahb6tUujPh9qaImA8aF8RQg==",
+      "path": "microsoft.diasymreader/2.2.0-beta.25358.103",
+      "hashPath": "microsoft.diasymreader.2.2.0-beta.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RuBPMBpyrU6iYbvvLkZ/SC4fzHS3n5PGZOphZxDWbrBqXGZV58TZdUmHyvlZVRKU93YaI8JQFOba4B162Gv8vA==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CQdZKtTyq/x33gsLH+U0tnuTH1i84FiQ50c0ZDt/WTBEL2n1b8R5m4xTXkRrRA2M/SiAURbHhW3X5xmcqWQ1ZQ==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TastiBVZwnuFASkT6RY533iaJB3rz02eV37uApsLZZsiY0VIjnsCTsR8mpoiI1BWJbOxtbJ0Cx1KiPWLAe5vSA==",
+      "path": "microsoft.extensions.filesystemglobbing/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.filesystemglobbing.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e/BK26jHs+9JopQzq5L92JlydlBBiTmGYdLZTTApYcfhVyuoQF4D5oP5NBSD4+zS7jPvTbc93v6Q4Pip+j9ilA==",
+      "path": "microsoft.extensions.logging/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.logging.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z6G8dWinjipqv95kV5/keax1UZvcyPZKJMqPATq0MxwDJhig/Dqs94esb9h+6liEvCo1KxP5ZQsLjmyAS+9NeQ==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uZmHwWxOKWptNWneTSyKNIi0NrDye+kkfAIcpy1gE/6Lp3LSJRyyU2/VYXs/CKQCabVN4O7OpwF5+8nZHOmEdg==",
+      "path": "microsoft.extensions.options/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.options.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-js9NFw6unlj5AQrQf2mm5fk9XCsJKwKkEUxt/vieRsvpa6u3EU8v62nEhTZnqAbYsg6Ru4O1+jxePdGeZXKmQg==",
+      "path": "microsoft.extensions.primitives/10.0.0-preview.6.25358.103",
+      "hashPath": "microsoft.extensions.primitives.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "Microsoft.NET.StringTools/17.15.0-preview-25358-103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UFg7mYDr3QhkislXm8NOjpFHpQIwN8DfCWjqE9lqLlL7mwxOk2Q1gYbTf8kWJFq8TPL2aH7VCHQzBNF6/xrjWA==",
+      "path": "microsoft.net.stringtools/17.15.0-preview-25358-103",
+      "hashPath": "microsoft.net.stringtools.17.15.0-preview-25358-103.nupkg.sha512"
+    },
+    "Microsoft.VisualStudio.SolutionPersistence/1.0.52": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oNv2JtYXhpdJrX63nibx1JT3uCESOBQ1LAk7Dtz/sr0+laW0KRM6eKp4CZ3MHDR2siIkKsY8MmUkeP5DKkQQ5w==",
+      "path": "microsoft.visualstudio.solutionpersistence/1.0.52",
+      "hashPath": "microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "path": "newtonsoft.json/13.0.3",
+      "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
+    },
+    "System.CommandLine/2.0.0-beta6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wjqjlSIRNWFLxyOENiqr/D7hMwK8E3iYwx//VzgMUoDywWncl0/syFRAc5+Etnf9uGOfK9O97oVrsnaRI59Fng==",
+      "path": "system.commandline/2.0.0-beta6.25358.103",
+      "hashPath": "system.commandline.2.0.0-beta6.25358.103.nupkg.sha512"
+    },
+    "System.Composition/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3Djj70fFTraOarSKmRnmRy/zm4YurICm+kiCtI0dYRqGJnLX6nJ+G3WYuFJ173cAPax/gh96REcbNiVqcrypFQ==",
+      "path": "system.composition/9.0.0",
+      "hashPath": "system.composition.9.0.0.nupkg.sha512"
+    },
+    "System.Composition.AttributedModel/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z8ZIx7ULyWY1chGIy1G70hRsEyUXTNl48wDVX0qLtfFsqworKBH0BQJsDOjXZJ4LV/Jv3P9m28AHEJe1J3C9KA==",
+      "path": "system.composition.attributedmodel/10.0.0-preview.6.25358.103",
+      "hashPath": "system.composition.attributedmodel.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Composition.Convention/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y63kACWpCQLSGe8alb9NhZS25Pxarae1M37nq295JiGaVwXIRVW3UOLrP9AHI32NDBnZanjH7JgH3HY7of29fA==",
+      "path": "system.composition.convention/10.0.0-preview.6.25358.103",
+      "hashPath": "system.composition.convention.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Composition.Hosting/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-60vooyHGTl7YmKCAcrEAdglvGSH9qzeJAjhxLOczELpl2BTH4pqC8FeMPjTDdjMxTH+lPuQ+sMt1guDnmJsBTA==",
+      "path": "system.composition.hosting/10.0.0-preview.6.25358.103",
+      "hashPath": "system.composition.hosting.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Composition.Runtime/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U0bUVMmevH/mTfnOMJyBNVgja6EX1UMVJmekVtNni5rIXDMHbEADe/gEZH2zLr/H6l/Tb79ZG703J55uLbxf/g==",
+      "path": "system.composition.runtime/10.0.0-preview.6.25358.103",
+      "hashPath": "system.composition.runtime.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Composition.TypedParts/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+2PUhgZiIAjnL80SihSHynO7EUafAqbim8vQtooeuGOIjWVjRShW6kdNNrsa1/q92CYDosEdspzln9z0g8wtiw==",
+      "path": "system.composition.typedparts/10.0.0-preview.6.25358.103",
+      "hashPath": "system.composition.typedparts.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iq5FPBWgS1jFQI4fdVYlNiB3R9FDQ4rgkhFMJhbQPsaIqkoQnU3FUJyIgd3cqqxd7hf6H+d4kc4qab2Lb08sjQ==",
+      "path": "system.configuration.configurationmanager/10.0.0-preview.6.25358.103",
+      "hashPath": "system.configuration.configurationmanager.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-C6MCCouII3XJyuhEg8zq593giX7RTz7C+qaMeU7aPDSxddeie7nv+d0r395s8+KXL7Oc01VrPKLXz2IY52wCmg==",
+      "path": "system.diagnostics.eventlog/10.0.0-preview.6.25358.103",
+      "hashPath": "system.diagnostics.eventlog.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Reflection.MetadataLoadContext/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FB2MehGSkpIyVAxnf2atkVIf1yFThqklK2Qe2jQ+eSRwtRyimtxnh28FrkLNv1iiO43FOEXI0yaGDAkicbCBoQ==",
+      "path": "system.reflection.metadataloadcontext/10.0.0-preview.6.25358.103",
+      "hashPath": "system.reflection.metadataloadcontext.10.0.0-preview.6.25358.103.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/10.0.0-preview.6.25358.103": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jUV+VniG75IT6Xqj9qbFPzyLYf1cGO+FJM+dEahsN1D3rKHZVBLQGAuCQymPAI8O0I5gf3pnldtj9ACxIasXfA==",
+      "path": "system.security.cryptography.protecteddata/10.0.0-preview.6.25358.103",
+      "hashPath": "system.security.cryptography.protecteddata.10.0.0-preview.6.25358.103.nupkg.sha512"
+    }
+  }
+}

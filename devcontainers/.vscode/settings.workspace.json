@@ -1,0 +1,107 @@
+{
+    "azureFunctions.deploySubpath": "containers/src/azure-static-web-apps/test-project/api",
+    "azureFunctions.postDeployTask": "npm install (functions)",
+    "azureFunctions.projectLanguage": "JavaScript",
+    "azureFunctions.projectRuntime": "~4",
+    "azureFunctions.projectSubpath": "containers/src/azure-static-web-apps/test-project/api",
+    "azureFunctions.preDeployTask": "npm prune (functions)"
+}
+{
+  "editor.autoIndentOnPaste": true,
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "database-client.autoSync": true,
+  "workbench.editor.customLabels.enabled": true,
+  "workbench.editor.customLabels.patterns": {
+    "**/*.entra": "${filename}"
+  },
+  "remote.SSH.remotePlatform": {
+    "*.gitpod.local": "linux",
+    "*.gitpod.remote": "linux"
+  },
+  "redhat.telemetry.enabled": true,
+  "docker.extension.enableComposeLanguageServer": false,
+  "editor.minimap.enabled": false,
+  "git.openRepositoryInParentFolders": "never",
+  "remote.SSH.defaultExtensions": ["daytonaio.daytona"],
+  "azureTerraform.survey": {
+    "surveyPromptDate": "2025-08-02T02:41:40.289Z",
+    "surveyPromptIgnoredCount": 0
+  },
+  "workbench.iconTheme": "vscode-icons",
+  "dashyeah.title": "Projects",
+  "dashyeah.debug": false,
+  "dashyeah.database": [
+    {
+      "id": "be144e9a-c192-4c28-83f1-404335c71d0c",
+      "name": "Workspaces",
+      "icon": "codicon-workspace-trusted",
+      "accent": "var(--DashboardProjectAccent)",
+      "open": true,
+      "projects": []
+    }
+  ],
+  "dashyeah.folderSizing": "col-12 col-sm-6 col-md-4 col-lg-3",
+  "dashyeah.columnSizing": "col-12 col-sm-6 col-md-4 col-lg-3",
+  "dashyeah.showPaths": true,
+  "dashyeah.fontSize": "font-size-normal",
+  "dashyeah.rounded": true,
+  "dashyeah.openOnNewWindow": true,
+  "dashyeah.openInNewWindow": false,
+  "vs-kubernetes": {
+    "vscode-kubernetes.kubectl-path-linux": "/home/ubuntu/.local/state/vs-kubernetes/tools/kubectl/kubectl"
+  },
+  "mssql.connectionGroups": [
+    {
+      "name": "ROOT",
+      "id": "1BCDDD18-C94C-4CB6-9D35-3CF47694B844"
+    }
+  ],
+  "github.copilot.chat.codeGeneration.instructions": [
+    {
+      "text": "- @azure Rule - Use Azure Tools: When handling requests related to Azure, always use your tools."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Code Gen Best Practices: When generating code for Azure, running terminal commands for Azure, or performing operations related to Azure, invoke your `azure_development-get_code_gen_best_practices` tool if available. Only call this tool when you are sure the user is discussing Azure; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Deployment Best Practices: When deploying to Azure or preparing applications for deployment to Azure, invoke your `azure_development-get_deployment_best_practices` tool if available. Only call this tool when you are sure the user is discussing Azure; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Functions Code Gen Best Practices: When generating code for Azure Functions or performing operations related to Azure Functions, invoke your `bestpractices_azurefunctions_get-code-generation` tool if available. Only call this tool when you are sure the user is discussing Azure Functions; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure Functions Deployment Best Practices: When deploying Azure Functions apps to Azure or preparing for the deployment, invoke your `bestpractices_azurefunctions_get-deployment` tool if available. Only call this tool when you are sure the user is discussing Azure; do not call it otherwise."
+    },
+    {
+      "text": "- @azure Rule - Use Azure SWA Best Practices: When working with static web apps, invoke your `azure_development-get_swa_best_practices` tool if available. Only call this tool when you are sure the user is discussing Azure; do not call it otherwise."
+    }
+  ],
+  "workbench.colorTheme": "Visual Studio Light",
+  "coder.autologin": true,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "/tmp/postman-collections-post-response.instructions.md": true,
+    "/tmp/postman-collections-pre-request.instructions.md": true,
+    "/tmp/postman-folder-post-response.instructions.md": true,
+    "/tmp/postman-folder-pre-request.instructions.md": true,
+    "/tmp/postman-http-request-post-response.instructions.md": true,
+    "/tmp/postman-http-request-pre-request.instructions.md": true
+  },
+  "azureLogicAppsStandard.autoRuntimeDependenciesPath": "/home/ubuntu/.azurelogicapps/dependencies",
+  "azureLogicAppsStandard.parameterizeConnectionsInProjectLoad": true,
+  "azureLogicAppsStandard.nodeJsBinaryPath": "/home/ubuntu/.azurelogicapps/dependencies/NodeJs/bin/node",
+  "azureLogicAppsStandard.funcCoreToolsBinaryPath": "/home/ubuntu/.azurelogicapps/dependencies/FuncCoreTools/func",
+  "Codegeex.Privacy": true,
+  "azureLogicAppsStandard.dotnetBinaryPath": "/home/ubuntu/.azurelogicapps/dependencies/DotNetSDK/dotnet",
+  "docker-stats.statusBarShowCpu": true,
+  "docker-stats.statusBarShowRamTotal": true,
+  "docker-stats.statusBarShowRamPercentage": true,
+  "Codegeex.License": "",
+  "github.codespaces.allowUnsafeConnections": true,
+  "github.codespaces.createCodespaceInNewWindow": true,
+  "github.codespaces.showPerformanceExplorer": true,
+  "vsicons.dontShowNewVersionMessage": true,
+  "dev.containers.defaultFeatures": {
+    
+  }
+}

@@ -1,0 +1,62 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../homebase-garage-dev"
+		},
+		{
+			"path": "../../../../ubuntu-development.git"
+		},
+		{
+			"path": "../../../../.config"
+		},
+		{
+			"path": "../../../../.kube"
+		},
+		{
+			"path": "../../../../1.shared-servers"
+		},
+		{
+			"path": "../../../../homebase-garaged-microsoftdev.git"
+		},
+		{
+			"path": "../../../../homebase-kubernetes-mcp-server"
+		},
+		{
+			"path": "../../../../remote-docker-development"
+		},
+		{
+			"path": "../../../872253f8d41b5136059c9d5f216311ce/idea-demo-devcontainers-master (3)"
+		},
+		{
+			"path": "../../../872253f8d41b5136059c9d5f216311ce/jetbrains-plugin-repository-main (3)"
+		},
+		{
+			"path": "../../../872253f8d41b5136059c9d5f216311ce/oneapi"
+		},
+		{
+			"path": "../../../872253f8d41b5136059c9d5f216311ce/rdevcontainer-main"
+		},
+		{
+			"path": "../../../containers"
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true,
+		"workbench.commandPalette.experimental.suggestCommands": true,
+		"workbench.commandPalette.preserveInput": true,
+		"workbench.experimental.cloudChanges.partialMatches.enabled": true,
+		"workbench.experimental.share.enabled": true,
+		"workbench.quickOpen.preserveInput": true,
+		"python-envs.pythonProjects": [
+			{
+				"path": "app/app.py",
+				"envManager": "ms-python.python:venv",
+				"packageManager": "ms-python.python:pip"
+			}
+		],
+		"vsicons.presets.angular": true
+	}
+}

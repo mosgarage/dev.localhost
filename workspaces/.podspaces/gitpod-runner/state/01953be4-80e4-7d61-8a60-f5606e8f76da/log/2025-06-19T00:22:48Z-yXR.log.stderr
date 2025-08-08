@@ -1,0 +1,15 @@
+Error: another runner is already running (PID: 699791). To start a new runner, either:
+1. Stop the existing runner with: kill 699791
+2. Force remove the lock file (if you're sure no other runner is running): rm /home/officialmofabs/gitpod-runner/runner.lock
+Usage:
+  gitpod-runner run [flags]
+
+Flags:
+      --gateway-endpoint string         endpoint of the Gitpod gateway
+  -h, --help                            help for run
+      --keep-active-interval duration   interval at which to keep the runner active (default 1m0s)
+      --max-concurrent-reconciles int   maximum number of concurrent reconciles (default 5)
+      --resync-interval duration        interval at which to resync environments (default 1m0s)
+      --root-dir string                 directory where we keep persistent data for the runner, e.g. binaries included in the installer and the base rootfs/image (default "/home/officialmofabs/gitpod-runner")
+      --runner-id string                ID of the runner
+

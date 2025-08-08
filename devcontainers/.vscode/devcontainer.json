@@ -1,0 +1,221 @@
+{
+  "name": "ecampuslearning-localhost",
+  "image": "ghcr.io/open-cloud-dev/devcontainers/full",
+  "containerUser": "ecampusdev",
+  "workspaceFolder": "/media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd72/home/ecampuslearning.localhost",
+    "settings": {
+        "git.ignoreLimitWarning": true,
+        "terminal.integrated.shell.linux": "/bin/bash",
+        "terminal.integrated.env.linux": {
+            "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+        },
+        "hostRequirements": {
+		"cpus": 8,
+		"memory": "32gb",
+		"storage": "64gb"
+	},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	 "forwardPorts": [5010, 5011],
+	 "portsAttributes": {
+			"5001": {
+				"protocol": "https"
+			}
+	 }
+
+	// Use 'postCreateCommand' to run commands after the container is created.
+	"postCreateCommand": "dotnet restore",
+	"onCreateCommand": "dotnet new install Aspire.ProjectTemplates::9.1.0 --force",
+	"postStartCommand": "dotnet dev-certs https --trust",
+	"customizations": {          
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-azuretools.vscode-azurefunctions",
+        "ms-azuretools.vscode-azureresourcegroups",
+        "ms-kubernetes-tools.vscode-kubernetes-tools",
+        "ms-vscode-remote.vscode-remote-extensionpack",
+        "redhat.vscode-yaml",
+        "bierner.markdown-preview-github-styles",
+        "RuslanRystsov.github-status"
+      ]
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/azure-cli:1": {},
+    "ghcr.io/devcontainers/features/common-utils": {
+      "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/features/python:1": {},
+        "ghcr.io/devcontainers/features/go:1": {},
+        "ghcr.io/devcontainers/features/node:1": {},
+        "ghcr.io/devcontainers/features/java:1": {},
+        "ghcr.io/devcontainers/features/dotnet:1": {},
+        "ghcr.io/devcontainers/features/rust:1": {},
+        "ghcr.io/devcontainers/features/csharp:1": {},
+        "ghcr.io/devcontainers/features/cpp:1": {},
+        "ghcr.io/devcontainers/features/ruby:1": {},
+        "ghcr.io/devcontainers/features/php:1": {},
+        "ghcr.io/devcontainers/features/scala:1": {},
+        "ghcr.io/devcontainers/features/swift:1": {},
+        "ghcr.io/devcontainers/features/elixir:1": {},
+        "ghcr.io/devcontainers/features/terraform:0": {},
+        "ghcr.io/devcontainers/features/powershell:1": {},
+        "ghcr.io/devcontainers/features/docker-in-docker:1": {},
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {},
+        "ghcr.io/devcontainers/features/azure-cli:1": {},
+        "ghcr.io/devcontainers/features/aws-cli:1": {},
+        "ghcr.io/devcontainers/features/kubernetes:1": {},
+        "ghcr.io/devcontainers/features/openshift-cli:1": {},
+        "ghcr.io/devcontainers/features/istio-cli:1": {},
+        "ghcr.io/devcontainers/features/argocd:1": {},
+        "ghcr.io/devcontainers/features/argoworkflows:1": {},
+        "ghcr.io/devcontainers/features/argocli:1": {},
+        "ghcr.io/devcontainers/features/argotoolbox:1": {},
+          ]
+        }
+      ]
+    
+,
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "christian-kohler.npm-intellisense"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-dotnettools.csdevkit"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-azuretools.vscode-azurefunctions"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "DavidAnson.vscode-markdownlint"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "firefox-devtools.vscode-firefox-debug"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "GitHub.vscode-pull-request-github"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-azuretools.vscode-containers"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "firefox-devtools.vscode-firefox-debug"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-azuretools.vscode-azureresourcegroups"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-dotnettools.csdevkit"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-kubernetes-tools.vscode-kubernetes-tools"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "firefox-devtools.vscode-firefox-debug"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-kubernetes-tools.vscode-kubernetes-tools"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-vscode-remote.vscode-remote-extensionpack"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-vscode-remote.vscode-remote-extensionpack"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "redhat.vscode-yaml"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "ms-dotnettools.vscode-dotnet-runtime"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "Vue.volar"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "bierner.markdown-preview-github-styles"
+    ]
+  }
+},
+"customizations": {
+  "vscode": {
+    "extensions": [
+      "RuslanRystsov.github-status"
+    ]
+  }
+}

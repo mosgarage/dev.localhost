@@ -1,0 +1,9 @@
+PROJECT_NAME=ecampuslearning.localhost
+PROJECT_DESCRIPTION=Homebase for MosGarage
+PROJECT_VERSION=1.0.0
+PROJECT_AUTHOR=officialmofabs
+PROJECT_ROOT_PATH=/media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd72/home/ecampuslearning.localhost
+PROJECT_ENV_FILE=/media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd72/home/ecampuslearning.localhost/.env
+PROJECT_CONFIG_DIR=/media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd72/home/ecampuslearning.localhost/.config
+PROJECT_CONFIG_FILE=/media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd72/home/ecampuslearning.localhost/config.yml
+PROJECT_GITHUB_URL=

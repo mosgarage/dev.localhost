@@ -1,0 +1,24 @@
+name: Deploy
+
+on:
+  push:
+    branches: [ master ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v2
+
+    - name: Setup SSH key
+      run: echo "${{ secrets.MOSGARAGE_DUCKDNS_ORG_SSH_PRIVATE_KEY }}" > ~/.ssh/id_ed25519
+
+    - uses: humbertocrispim/ssh-docker-compose-action@v1.0.0
+      name: Remote Deployment with Docker-Compose
+      with:
+        ssh_host: mosgarage.duckdns.org
+        ssh_private_key: ${{ secrets.MOSGARAGE_DUCKDNS_ORG_SSH_PRIVATE_KEY }}
+        ssh_user: ${{ secrets.MOSGARAGE_DUCKDNS_ORG_SSH_USER }}
+        docker_compose_prefix: mosgarage
+        pull: true # Update images when pulling

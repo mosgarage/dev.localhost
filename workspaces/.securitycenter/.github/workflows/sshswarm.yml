@@ -1,0 +1,20 @@
+name: Deploy
+on:
+  push:
+    branches: [ master ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - actions/chockout@v2
+
+    - uses: humbertocrispim/ssh-docker-compose-action@v1.0.0
+      name: Remote Deployment with Docker-Stack
+      with:
+        ssh_host: mosgarage.duckdns.org
+        ssh_private_key: ${{ secrets.MOSGARAGE_DUCKDNS_ORG_SSH_PRIVATE_KEY }}
+        ssh_user: ${{ secrets.MOSGARAGE_DUCKDNS_ORG_SSH_USER }}
+        docker_compose_prefix: mosgarage
+        use_stack: 'true'

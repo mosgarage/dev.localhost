@@ -1,0 +1,16 @@
+time=2025-06-19T01:05:16.706+01:00 level=INFO msg="Starting Gitpod runner daemon" commit=40515a3cd0b4cc38079762473ae5780cf440471b build.time=2025-06-12T11:23:39Z build.version=20250612.682 go.version=go1.24.2 go.os=linux go.arch=amd64 runner.id=01953be4-80e4-7d61-8a60-f5606e8f76da runner.rootDir=/home/officialmofabs/gitpod-runner runner.stateDir=/home/officialmofabs/gitpod-runner/state/01953be4-80e4-7d61-8a60-f5606e8f76da endpoint=https://app.gitpod.io/api
+time=2025-06-19T01:05:16.717+01:00 level=INFO msg="Acquired runner lock" pid=699791 lockFile=/home/officialmofabs/gitpod-runner/runner.lock
+time=2025-06-19T01:05:19.694+01:00 level=INFO msg="Selected and cached closest gateway" gateway=https://us01.gitpod.dev:8443 latency=484.490217ms
+time=2025-06-19T01:05:20.703+01:00 level=INFO msg="got new Nebula host" host=100.64.88.244 hostID=01953be4-80e4-7d61-8a60-f5606e8f76da serviceHost=false clientDomain=01953be4-80e4-7d61-8a60-f5606e8f76da.us01.gitpod.dev callAgain=1m0s
+time=2025-06-19T01:05:21.057+01:00 level=INFO msg=listening addr=:80
+time=2025-06-19T01:05:21.733+01:00 level=INFO msg="Runner marked active"
+anged" status=1
+time=2025-06-19T01:05:21.733+01:00 level=INFO msg="Runner marked active"
+time=2025-06-19T01:05:21.872+01:00 level=INFO msg="Successfully updated runner configuration schema during startup"
+time=2025-06-19T01:05:21.998+01:00 level=INFO msg="Bitmap IP allocator initialized" subnet=172.26.0.0/16
+time=2025-06-19T01:05:22.031+01:00 level=INFO msg="Starting NAT setup"
+time=2025-06-19T01:05:22.032+01:00 level=INFO msg="Creating a temporary test table to verify connectivity"
+time=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush for NAT settime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush for NAT time=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flutime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush for NAT setutime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flutime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush for NAT setutime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush ftime=2025-06-19T01:05:22.049+01:00 level=INFO msg="Performing final flush for NAT setup"
+time=2025-06-19T01:05:22.140+01:00 level=INFO msg="Forward chain not found; creating"time=2025-06-19T01:05:22.140+01:00 level=INFO msg="Forward chain not found; creating" chain=gitpod_runner_forward
+time=2025-06-19T01:05:22.721+01:00 level=INFO msg="Running update checker..."
+time=2025-06-19T01:05:22.752+01:00 level=INFO msg="Starting periodic update check" interval=1h0m0s

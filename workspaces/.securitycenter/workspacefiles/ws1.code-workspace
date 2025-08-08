@@ -1,0 +1,203 @@
+{
+	"folders": [
+		{
+			"path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/rootworkspace.code-workspace"
+		},
+        {
+			"path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/.config"
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-localhost"
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-dashboard"
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-on-git"
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/ssh-config"
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-workspace"
+		},
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-localhost"
+        },
+        {
+			"path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-workspace/workspace.code-workspace
+		},
+        {
+			"path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/mosgarage-dashboard/dashboard.code-workspace"
+		},
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/.envhub
+        },
+        {
+            "path": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/shared"
+        },
+	],
+    [
+	"settings": {
+		"workbench.colorCustomizations": {},
+		"git.ignoreLimitWarning": true,
+		"editor.inlineSuggest.suppressSuggestions": true,
+		"editor.inlineSuggest.syntaxHighlightingEnabled": true,
+		"editor.suggest.localityBonus": true,
+		"editor.suggest.preview": true,
+		"editor.suggest.shareSuggestSelections": true,
+		"editor.suggest.showStatusBar": true,
+		"editor.suggest.snippetsPreventQuickSuggestions": true,
+		"files.autoGuessEncoding": true,
+		"files.autoSaveWhenNoErrors": true,
+		"files.autoSaveWorkspaceFilesOnly": true,
+		"workbench.view.alwaysShowHeaderActions": true,
+		"workbench.view.showQuietly": {
+			"workbench.panel.output": true
+		},
+		"scm.alwaysShowActions": true,
+		"scm.alwaysShowRepositories": true,
+		"extensions.closeExtensionDetailsOnViewChange": true,
+		"terminal.integrated.allowMnemonics": true,
+		"terminal.integrated.copyOnSelection": true,
+		"terminal.integrated.cursorBlinking": true,
+		"terminal.integrated.enableImages": true,
+		"remote.localPortHost": "allInterfaces",
+		"remote.downloadExtensionsLocally": true,
+		"notebook.experimental.remoteSave": true,
+		"notebook.formatOnCellExecution": true,
+		"notebook.formatOnSave.enabled": true,
+		"notebook.multiCursor.enabled": true,
+		"notebook.outline.showCodeCells": true,
+		"notebook.variablesView": true,
+		"interactiveWindow.promptToSaveOnClose": true
+	}
+	{
+    "cmake.sourceDirectory": "/home/ecampusdev/OneDrive/Apps/code-sync/.mosgarage/.config/cmake"
+    },
+    {
+        "docker.host": "tcp://localhost:2375",
+        "docker.dockerComposeFile": [
+            "${workspaceFolder}/docker-compose.yml"
+        ],
+        "docker.dockerComposeService": "mosgarage",
+        "docker.dockerComposeCommand": "up -d --build --remove-orphans",
+        "docker.dockerComposeStopCommand": "stop",
+        "docker.dockerComposeDownCommand": "down"
+    },
+    {    "python.analysis.extraPaths": [
+        "/home/ecampusdev/.vscode-insiders/extensions/continue.continue-0.0.412-linux-x64"
+        
+        "python.autoComplete.extraPaths": [
+        "/home/ecampusdev/.vscode-insiders/extensions/continue.continue-0.0.412-linux-x64"
+    }
+    }
+
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "clean (functions)",
+        "command": "dotnet",
+        "args": [
+          "clean",
+          "/property:GenerateFullPaths=true",
+          "/consoleloggerparameters:NoSummary"
+        ],
+        "type": "process",
+        "problemMatcher": "$msCompile",
+        "options": {
+          "cwd": "/home/mosgarage/workspaces/AzureFunctionsSamples/AppConfigSyncFunction/AppConfigSyncFunction"
+        }
+      },
+      {
+        "vscode_version": "1.94.0",
+        "extension_version": "",
+        "service_provider": "OpenAI",
+        "host": "api.openai.com",
+        "base_url": "https://api.openai.com/v1",
+        "inference_model": "setup-required",
+        "inference_deploy": "setup-required",
+        "embeddings_model": "setup-required",
+        "embeddings_deploy": "setup-required",
+        "az_api_version": "2023-05-15"
+      },
+      {
+        "label": "build (functions)",
+        "command": "dotnet",
+        "args": [
+          "build",
+          "/property:GenerateFullPaths=true",
+          "/consoleloggerparameters:NoSummary"
+        ],
+        "type": "process",
+        "dependsOn": "clean (functions)",
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": "$msCompile",
+        "options": {
+          "cwd": "${workspaceFolder}/AzureFunctionsSamples/AppConfigSyncFunction/AppConfigSyncFunction"
+        }
+      },
+      {
+        "label": "clean release (functions)",
+        "command": "dotnet",
+        "args": [
+          "clean",
+          "--configuration",
+          "Release",
+          "/property:GenerateFullPaths=true",
+          "/consoleloggerparameters:NoSummary"
+        ],
+        "type": "process",
+        "problemMatcher": "$msCompile",
+        "options": {
+          "cwd": "${workspaceFolder}/AzureFunctionsSamples/AppConfigSyncFunction/AppConfigSyncFunction"
+        }
+      },
+      {
+        "label": "publish (functions)",
+        "command": "dotnet",
+        "args": [
+          "publish",
+          "--configuration",
+          "Release",
+          "/property:GenerateFullPaths=true",
+          "/consoleloggerparameters:NoSummary"
+        ],
+        "type": "process",
+        "dependsOn": "clean release (functions)",
+        "problemMatcher": "$msCompile",
+        "options": {
+          "cwd": "${workspaceFolder}/AzureFunctionsSamples/AppConfigSyncFunction/AppConfigSyncFunction"
+        }
+      },
+      {
+        "type": "func",
+        "dependsOn": "build (functions)",
+        "options": {
+          "cwd": "${workspaceFolder}/AzureFunctionsSamples/AppConfigSyncFunction/AppConfigSyncFunction/bin/Debug/netcoreapp3.1"
+        },
+        "command": "host start",
+        "isBackground": true,
+        "problemMatcher": "$func-dotnet-watch"
+      }
+    ]
+  }
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Attach to .NET Functions",
+        "type": "coreclr",
+        "request": "attach",
+        "processId": "${command:azureFunctions.pickProcess}"
+      }
+    ]
+  }
+    "remote.SSH.remotePlatform": {
+        "*.gitpod.local": "linux",
+        "*.gitpod.remote": "linux",
+        "*.gitpod.io": "linux"
+},

@@ -1,0 +1,17 @@
+services:
+ mosgarage:
+    dns:
+      - 1.1.1.1
+    env_file: ../configuration/.default.env
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - "..:/home"
+      - "~/.gitignore:/home/.gitignore"
+      - "~/.ssh:/home/.ssh"
+      - "/var/run/docker.sock:/var/run/docker.sock"
+      - "/home/mosgarage/.devcontainer/mosgarage-microsoftdev/mosgarage-dotnet/dotnet-project:/home/mosgarage/dotnet-project"
+    ports:
+      - "127.0.0.10:8888:8888"
+    command: sleep infinity

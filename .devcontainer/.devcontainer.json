@@ -1,0 +1,12 @@
+{
+	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-azuretools.vscode-containers",
+				"christian-kohler.npm-intellisense",
+				"ms-vscode.azure-repos"
+			]
+		}
+	}
+}
