@@ -1,0 +1,10 @@
+{
+    "workbench.colorCustomizations": {
+        "editor.lineHighlightBackground": "#1073cf2d",
+        "editor.lineHighlightBorder": "#9fced11f",
+        "activityBar.background": "#352A33",
+        "titleBar.activeBackground": "#4A3B47",
+        "titleBar.activeForeground": "#FBFAFB"
+    },
+    "git.ignoreLimitWarning": true
+}
