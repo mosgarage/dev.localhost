@@ -1,6 +1,6 @@
 ARG VARIANT=9.0-bookworm-slim
-FROM mcr.microsoft.com/dotnet/sdk:${VARIANT}
-ENV PATH $PATH:/home/vscode/.dotnet:/home/vscode/.dotnet/tools
+FROM mcr.microsoft.com/dotnet/sdk:10.0.100
+ENV PATH /home/officialmofabs/.dotnet:/home/vscode/.dotnet:/home/vscode/.dotnet/tools
 
 RUN chmod -R a+w /usr/share/dotnet
 
