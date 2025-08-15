@@ -17,7 +17,7 @@
         "mindaro-dev"
     ],
     [
-        "cmake.sourceDirectory": "/home/dev/.config/cmake"
+        "cmake.sourceDirectory": "/home/officialmofabs/dev-git/.config/cmake"
     ],
     "Codegeex.License": "",
     "remote.SSH.defaultExtensions": [
@@ -29,7 +29,7 @@
     "git-autoconfig.configList": [
         {
             "user.email": "officialmofabs@outlook.com",
-            "user.name": "Moses Ayankoya"
+            "user.name": "Moses Fabiyi"
         }
     ],
     "workbench.editor.customLabels.enabled": true,
@@ -41,7 +41,7 @@
         "{hexdiff}:/**/*.*": "hexEditor.hexedit"
     },
     "database-client.autoSync": true,
-    "oracledevtools.connectionConfiguration.configFilesFolder": "/home/ecampusdev/Oracle/network/admin",
+    "oracledevtools.connectionConfiguration.configFilesFolder": "/home/officialmofabs/Oracle/network/admin",
     "[oraclesql]": {
         "editor.suggest.showSnippets": true,
         "editor.quickSuggestions": {
@@ -50,9 +50,9 @@
             "other": "on"
         }
     },
-    "oracledevtools.connectionConfiguration.walletFileFolder": "/home/ecampusdev/Oracle/network/admin",
-    "oracledevtools.bookmarkFileFolder": "/home/ecampusdev/Oracle/oracle.oracledevtools",
-    "oracledevtools.download.otherFolder": "/home/ecampusdev/downloads",
+    "oracledevtools.connectionConfiguration.walletFileFolder": "/home/officialmofabs/Oracle/network/admin",
+    "oracledevtools.bookmarkFileFolder": "/home/officialmofabs/Oracle/oracle.oracledevtools",
+    "oracledevtools.download.otherFolder": "/home/officialmofabs/downloads",
     "codestream.serverUrl": "https://codestream-api-v2-us1.service.newrelic.com",
     "security.workspace.trust.untrustedFiles": "open",
     "files.exclude": {
@@ -86,7 +86,7 @@
     "diffEditor.wordWrap": "off",
     "editor.guides.indentation": false,
     "editor.guides.bracketPairs": false,
-    "azureLogicAppsStandard.autoRuntimeDependenciesPath": "/home/vpc/.azurelogicapps/dependencies",
+    "azureLogicAppsStandard.autoRuntimeDependenciesPath": "/home/officialmofabs/.azurelogicapps/dependencies",
     "azureLogicAppsStandard.nodeJsBinaryPath": "node",
     "azureLogicAppsStandard.funcCoreToolsBinaryPath": "func",
     "azureLogicAppsStandard.dotnetBinaryPath": "dotnet",
@@ -213,7 +213,7 @@
             ]
         }
     },
-    "parallels-desktop.extension.path": "/home/developer/.parallels-desktop-vscode",
+    "parallels-desktop.extension.path": "/home/officialmofabs/.parallels-desktop-vscode",
     "chromiumide.metrics.showMessage": false,
     "chromiumide.metrics.collectMetrics": true,
     "github_info.currentFollowers": 22,
